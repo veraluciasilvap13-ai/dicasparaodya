@@ -11,3 +11,4 @@
 
 - Determine delayed-offer visibility from the Vturb element's playback time, not a page-load timer, so resumed playback and seeking reveal the offer at the configured video threshold.
 - Advertising head snippets (UTMify) are stored inert and activated on page load by the shared tracking starter together with the Meta Pixel, so one place controls when tracking starts; the page currently targets Brazil without a cookie banner, by owner request.
+- Render tracking requirements against the real route tree in Vitest with jsdom; this catches wiring regressions that helper-only tests miss.

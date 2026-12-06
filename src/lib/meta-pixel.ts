@@ -1,4 +1,4 @@
-export const META_PIXEL_IDS = ["2660709101023593", "1368693381931813"];
+export const META_PIXEL_IDS = ["920883483293223"];
 
 type Fbq = ((...args: unknown[]) => void) & { callMethod?: (...a: unknown[]) => void; queue?: unknown[][]; push?: unknown; loaded?: boolean; version?: string };
 declare global { interface Window { fbq?: Fbq; _fbq?: Fbq } }
@@ -31,6 +31,3 @@ export function startMetaPixel() {
 
 export function metaPixelStarted() { return started; }
 
-export function trackInitiateCheckout() {
-  if (started && window.fbq) window.fbq("track", "InitiateCheckout");
-}

@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { hasReachedOfferTime } from "@/lib/offer-timing";
 
-import { trackInitiateCheckout } from "@/lib/meta-pixel";
 const CHECKOUT_URL = "https://pay.hotmart.com/R107974728Q?checkoutMode=10";
 
 export const Route = createFileRoute("/")({
@@ -136,7 +135,7 @@ function Index() {
           <h1 className="mx-auto max-w-[372px]">
             <img
               src="/head.png"
-              alt="Ascolta queste 9 parole prima di dormire e svegliati con il nodo del salute sciolto"
+              alt="Ascolta queste 9 parole prima di dormire e svegliati con il nodo del denaro sciolto"
               className="mx-auto block w-full"
             />
           </h1>
@@ -154,7 +153,6 @@ function Index() {
             <div className="mx-auto mt-8 max-w-[365px] text-center" data-delayed-offer>
               <a
                 href={CHECKOUT_URL}
-                onClick={trackInitiateCheckout}
                 className="block overflow-hidden rounded-[8px] bg-checkout shadow-checkout"
               >
                 <img src="/btnaction.png" alt="Voglio contribuire e sciogliere i miei nodi ora!" className="block w-full" />
