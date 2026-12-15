@@ -6,7 +6,7 @@ import { getRouter } from '../router';
 
 afterEach(() => { cleanup(); vi.restoreAllMocks(); });
 
-describe('O pixel 920883483293223 envia somente PageView', () => {
+describe('O pixel 2229654157646952 envia somente PageView', () => {
   it('O visitante abre a página e apenas o novo pixel recebe uma visita', async () => {
     const calls: unknown[][] = [];
     window.fbq = (...args: unknown[]) => { calls.push(args); };
@@ -15,7 +15,7 @@ describe('O pixel 920883483293223 envia somente PageView', () => {
     await router.load();
     render(<RouterProvider router={router} />);
     await waitFor(() => expect(calls.some(call => call[1] === 'PageView')).toBe(true));
-    expect(calls.filter(call => call[0] === 'init').map(call => call[1])).toEqual(['920883483293223']);
+    expect(calls.filter(call => call[0] === 'init').map(call => call[1])).toEqual(['2229654157646952']);
     expect(calls.filter(call => call[0] === 'track').map(call => call[1])).toEqual(['PageView']);
   });
   it('O visitante clica no checkout e nenhum evento adicional é enviado à Meta', async () => {

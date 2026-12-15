@@ -11,3 +11,4 @@
 - [x] Change headline image to Nodo del Denaro without redesign.
 - [x] Replace both Meta pixels with 920883483293223 and send only PageView.
 - [x] Verify headline and PageView-only tracking, preserving offer timing and checkout.
+- [x] Replace Meta pixel 920883483293223 with 2229654157646952 and point the delayed button to https://pay.cakto.com.br/7cc7uxq_1341685.

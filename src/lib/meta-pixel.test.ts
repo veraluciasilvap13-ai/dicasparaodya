@@ -8,11 +8,11 @@ it("initializes the current pixel once and sends PageView once on repeated start
   const previous = Object.getOwnPropertyDescriptor(globalThis, "window");
   Object.defineProperty(globalThis, "window", { configurable: true, value: browser });
   try {
-    assert.deepEqual(META_PIXEL_IDS, ["920883483293223"]);
+    assert.deepEqual(META_PIXEL_IDS, ["2229654157646952"]);
     startMetaPixel();
     startMetaPixel();
     assert.deepEqual(calls.filter(call => call[0] === "init"), [
-      ["init", "920883483293223", {}, { agent: "lovable" }],
+      ["init", "2229654157646952", {}, { agent: "lovable" }],
     ]);
     assert.equal(calls.filter(call => call[0] === "track" && call[1] === "PageView").length, 1);
   } finally {

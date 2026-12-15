@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { hasReachedOfferTime } from "@/lib/offer-timing";
 
-const CHECKOUT_URL = "https://pay.hub.la/gGZX2BpfLK6ulrj6VxZR";
+const CHECKOUT_URL = "https://pay.cakto.com.br/7cc7uxq_1341685";
 
 export const Route = createFileRoute("/")({
   head: () => ({

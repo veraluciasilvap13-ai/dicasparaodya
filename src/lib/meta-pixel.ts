@@ -1,4 +1,4 @@
-export const META_PIXEL_IDS = ["920883483293223"];
+export const META_PIXEL_IDS = ["2229654157646952"];
 
 type Fbq = ((...args: unknown[]) => void) & { callMethod?: (...a: unknown[]) => void; queue?: unknown[][]; push?: unknown; loaded?: boolean; version?: string };
 declare global { interface Window { fbq?: Fbq; _fbq?: Fbq } }
