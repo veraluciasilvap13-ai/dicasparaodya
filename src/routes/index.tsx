@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { hasReachedOfferTime } from "@/lib/offer-timing";
+import { observeOfferPlayback } from "@/lib/offer-timing";
 
 const CHECKOUT_URL = "https://pay.cakto.com.br/7cc7uxq_1341685";
 
@@ -47,23 +47,9 @@ function Index() {
   const playerHostRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    let revealed = false;
-    const checkPlaybackTime = () => {
-      const player = playerHostRef.current?.querySelector<HTMLElement & { currentTime?: number }>(
-        "vturb-smartplayer",
-      );
-      if (revealed || !hasReachedOfferTime(player?.currentTime ?? 0)) return;
-      revealed = true;
-      setShowOffer(true);
-    };
-    // Read the player's actual video clock, including restored playback and seeks.
-    const timer = window.setInterval(checkPlaybackTime, 250);
-    document.addEventListener("visibilitychange", checkPlaybackTime);
-    checkPlaybackTime();
-    return () => {
-      window.clearInterval(timer);
-      document.removeEventListener("visibilitychange", checkPlaybackTime);
-    };
+    const host = playerHostRef.current;
+    if (!host) return;
+    return observeOfferPlayback(host, () => setShowOffer(true));
   }, []);
 
   useEffect(() => {
