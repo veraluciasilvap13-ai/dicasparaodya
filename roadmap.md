@@ -13,3 +13,4 @@
 - [x] Verify headline and PageView-only tracking, preserving offer timing and checkout.
 - [x] Replace Meta pixel 920883483293223 with 2229654157646952 and point the delayed button to https://pay.cakto.com.br/7cc7uxq_1341685.
 - [x] Replaced UTMify pixel 6aef3e8e7305e31b17d9718e with 6b22c3cbc2adbd25bc3238ef; UTMs capture, Meta PageView, 34:28 delay and Cakto checkout unchanged.
+- [x] Point the delayed checkout button to https://pay.hotmart.com/R107974728Q?checkoutMode=10, keeping the 33:00 video delay.

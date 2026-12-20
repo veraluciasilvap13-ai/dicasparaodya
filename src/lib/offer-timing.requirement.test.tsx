@@ -32,7 +32,7 @@ describe('O botão de checkout aparece aos 33:00 do vídeo, inclusive no celular
     Object.defineProperty(player, 'currentTime', { configurable: true, value: 0 });
     playback(player, 1980);
     const button = await screen.findByRole('link', { name: buttonName });
-    expect(button.getAttribute('href')).toBe('https://pay.cakto.com.br/7cc7uxq_1341685');
+    expect(button.getAttribute('href')).toBe('https://pay.hotmart.com/R107974728Q?checkoutMode=10');
   });
   it('O visitante retoma o vídeo depois de 33:00 e o botão aparece', async () => {
     const player = await openPage();
